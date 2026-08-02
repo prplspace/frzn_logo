@@ -1,0 +1,9 @@
+{
+  "dirs": ["res://tests/combat"],
+  "double_strategy": "partial",
+  "log_level": 1,
+  "ignore_pause": true,
+  "should_exit": true,
+  "should_maximize": false,
+  "compact_mode": true
+}
